@@ -50,6 +50,8 @@ details{border-bottom:1px solid rgba(239,227,207,.22);padding:14px 0}summary{cur
 footer{padding:64px 0 80px;text-align:center}
 @media(max-width:860px){header{align-items:flex-start;min-height:0;padding-bottom:78vw}header .sahna{height:auto;width:158vw;right:-10vw;-webkit-mask-image:linear-gradient(180deg,transparent,#000 38%);mask-image:linear-gradient(180deg,transparent,#000 38%)}.sahna .hun{width:67.71%}header:after{background:linear-gradient(180deg,rgba(14,5,7,.9),rgba(14,5,7,.55) 55%,rgba(14,5,7,0) 75%),linear-gradient(0deg,var(--har),rgba(14,5,7,0) 9%)}.hoch{padding:64px 0 24px}.alham,.zur,.hos{grid-template-columns:1fr}.zur figure:first-child{grid-row:auto}section{padding:56px 0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.treiler video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border:1px solid rgba(243,156,46,.35);border-radius:6px;margin-top:22px}
+.uzeh{display:inline-block;margin-left:22px;color:var(--tsaas);font:19px Garchig,sans-serif;text-decoration:underline;text-decoration-color:var(--gal);text-underline-offset:6px}.uzeh:hover{color:var(--gal)}@media(max-width:480px){.uzeh{margin-left:16px;font-size:17px}}
 </style>
 </head>
 <body>
@@ -60,11 +62,16 @@ footer{padding:64px 0 80px;text-align:center}
     <h1><img class="logo" src="z/logo.webp" alt="WHO IS THE KILLER?" width="1100" height="616"></h1>
     <p class="mn">Өвөлжөөнд цугларсан хүмүүсийн дунд алуурчин бий. Ажлаа хийж, ажиглаж, хурал дээр түүнийг ол. Эсвэл алуурчин нь чи өөрөө.</p>
     <p class="en">There is a killer among the people of the winter camp. Do your tasks, watch the others and find him at the meeting. Unless it is you.</p>
-    <a class="tovch" data-tat href="#"><span class="mn">Суулгах</span><span class="en">Install</span></a>
+    <a class="tovch" data-tat href="https://github.com/uuganchimeg-cyber/who-is-the-killer/releases/download/v1.0/WHO-IS-THE-KILLER-Setup.exe"><span class="mn">Суулгах</span><span class="en">Install</span></a><a class="uzeh" href="#trailer"><span class="mn">Трейлер үзэх</span><span class="en">Watch the trailer</span></a>
     <div class="doorh"><span class="mn">Windows 10, 11 · 443 MB · Үнэгүй</span><span class="en">Windows 10, 11 · 443 MB · Free</span></div>
     <div class="utas"><span class="mn">Энэ тоглоом Windows компьютер дээр ажиллана. Энэ хуудсыг компьютероосоо нээгээд суулгаарай.</span><span class="en">This game runs on a Windows computer. Open this page there to install it.</span></div>
   </div></div>
 </header>
+
+<section id="trailer" class="treiler"><div class="dotor">
+  <h2><span class="mn">Трейлер</span><span class="en">Trailer</span></h2>
+  <video controls playsinline preload="none" poster="z/trailer.jpg" width="1280" height="720"><source src="z/trailer.mp4" type="video/mp4"></video>
+</div></section>
 
 <section id="zaavar"><div class="dotor">
   <h2><span class="mn">Суулгах заавар</span><span class="en">How to install</span></h2>
@@ -94,13 +101,12 @@ footer{padding:64px 0 80px;text-align:center}
     <dl><dt><span class="mn">Систем</span><span class="en">System</span></dt><dd>Windows 10, 11 (64-bit)</dd><dt><span class="mn">Санах ой</span><span class="en">Memory</span></dt><dd>8 GB RAM</dd><dt><span class="mn">График</span><span class="en">Graphics</span></dt><dd>DirectX 11</dd><dt><span class="mn">Дискний зай</span><span class="en">Disk space</span></dt><dd>650 MB</dd><dt><span class="mn">Бусад</span><span class="en">Also</span></dt><dd><span class="mn">Интернэт, микрофон, чихэвч</span><span class="en">Internet, a microphone and headphones</span></dd></dl></div>
 </div></section>
 
-<footer><a class="tovch" data-tat href="#"><span class="mn">Суулгах</span><span class="en">Install</span></a></footer>
+<footer><a class="tovch" data-tat href="https://github.com/uuganchimeg-cyber/who-is-the-killer/releases/download/v1.0/WHO-IS-THE-KILLER-Setup.exe"><span class="mn">Суулгах</span><span class="en">Install</span></a></footer>
 <script>
-// The page finds its own file: on NAME.github.io/REPO the installer is the newest release of that same repository.
-var FAIL='WHO-IS-THE-KILLER-Setup.exe', REPO='';
+// Where the Install buttons lead. Change this line when a new version is out.
+var TAT='https://github.com/uuganchimeg-cyber/who-is-the-killer/releases/download/v1.0/WHO-IS-THE-KILLER-Setup.exe';
 (function(){
-  var h=location.hostname, m=h.match(/^([^.]+)\.github\.io$/), r=REPO||(m?m[1]+'/'+(location.pathname.split('/')[1]||h):''), u=r?'https://github.com/'+r+'/releases/latest/download/'+FAIL:FAIL;
-  document.querySelectorAll('[data-tat]').forEach(function(a){a.href=u;a.addEventListener('click',function(){setTimeout(function(){document.getElementById('zaavar').scrollIntoView()},700)})});
+  document.querySelectorAll('[data-tat]').forEach(function(a){a.href=TAT;a.addEventListener('click',function(){setTimeout(function(){document.getElementById('zaavar').scrollIntoView()},700)})});
   if(!/Windows/.test(navigator.userAgent))document.querySelector('.utas').style.display='block';
   var d=document.documentElement, k='mn';try{k=localStorage.getItem('hel')||'mn'}catch(e){} d.lang=k;
   document.querySelector('.hel').onclick=function(){d.lang=d.lang=='mn'?'en':'mn';try{localStorage.setItem('hel',d.lang)}catch(e){}};
