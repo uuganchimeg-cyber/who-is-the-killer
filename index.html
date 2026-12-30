@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WHO IS THE KILLER?</title>
+<meta name="description" content="Өвөлжөөнд цугларсан хүмүүсийн дунд алуурчин бий. 15 хүртэл найзтайгаа онлайнаар тоглоорой.">
+<meta property="og:title" content="WHO IS THE KILLER?"><meta property="og:description" content="Өвөлжөөнд цугларсан хүмүүсийн дунд алуурчин бий."><meta property="og:image" content="z/share.jpg">
+<link rel="icon" href="z/icon.png">
+<style>
+@font-face{font-family:Garchig;src:url(z/WitkGarchig.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Bichig;src:url(z/WitkBichig.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box;margin:0}
+:root{--har:#0e0507;--ulaan:#a5140a;--gal:#f39c2e;--tsaas:#efe3cf;--bor:#280c0a;--bud:#c9b3a4}
+html{scroll-behavior:smooth;background:var(--har)}
+body{font:17px/1.6 Bichig,system-ui,sans-serif;color:var(--tsaas);background:var(--har);overflow-x:hidden}
+h1,h2,h3,.tovch{font-family:Garchig,Impact,sans-serif;font-weight:400;line-height:1.12;text-wrap:balance}
+[lang=en] .mn,[lang=mn] .en{display:none!important}
+.hel{position:absolute;z-index:3;top:18px;right:20px;background:none;border:1px solid rgba(239,227,207,.5);color:var(--tsaas);font:15px Garchig,sans-serif;padding:7px 13px;border-radius:5px;cursor:pointer}
+.hel:hover{border-color:var(--gal);color:var(--gal)}
+header{position:relative;min-height:min(100svh,860px);display:flex;align-items:center;isolation:isolate;overflow:hidden}
+header .sahna{position:absolute;z-index:-2;right:0;bottom:0;height:max(100%,56.25vw);aspect-ratio:16/9}
+.sahna img{position:absolute;right:0;bottom:0;width:100%;height:auto}.sahna .hun{width:55%}
+header:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(14,5,7,.94),rgba(14,5,7,.62) 34%,rgba(14,5,7,0) 62%),linear-gradient(0deg,var(--har),rgba(14,5,7,0) 16%)}
+.dotor{width:min(1160px,100%);margin:auto;padding:0 28px}
+.hoch{max-width:500px;padding:64px 0}
+.logo{width:min(430px,82vw);height:auto;display:block;margin:0 0 26px -6px}
+.hoch p{font-size:20px;line-height:1.5;margin-bottom:30px;max-width:26em}
+.tovch{display:inline-block;background:var(--gal);color:var(--bor);text-decoration:none;font-size:31px;padding:16px 44px 18px;border-radius:7px;box-shadow:inset 0 0 0 5px var(--gal),inset 0 0 0 6.5px rgba(92,28,12,.5),3px 5px 0 rgba(0,0,0,.5);transition:background .15s,transform .1s}
+.tovch:hover{background:#ffbe5c;box-shadow:inset 0 0 0 5px #ffbe5c,inset 0 0 0 6.5px rgba(92,28,12,.5),3px 5px 0 rgba(0,0,0,.5)}
+.tovch:active{transform:translateY(2px)} a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.doorh{margin-top:16px;color:var(--bud);font-size:15px}
+.utas{display:none;margin-top:16px;padding:12px 16px;border-left:3px solid var(--gal);background:rgba(0,0,0,.45);font-size:16px}
+section{padding:78px 0}
+h2{font-size:clamp(30px,4.4vw,46px);margin-bottom:34px}
+.alham{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;counter-reset:a;list-style:none;padding:0}
+.alham li{counter-increment:a;border-top:2px solid var(--ulaan);padding-top:18px}
+.alham li:before{content:counter(a);font:44px/1 Garchig,sans-serif;color:var(--gal);display:block;margin-bottom:10px}
+.alham h3{font-size:23px;margin-bottom:8px}.alham p{color:var(--bud)}.alham b{color:var(--tsaas);font-weight:400;border-bottom:1px solid var(--gal)}
+.zur{display:grid;grid-template-columns:7fr 5fr;gap:18px}
+figure{position:relative;overflow:hidden;border-radius:6px;background:#1c0c0c}
+figure img{width:100%;height:100%;object-fit:cover;display:block;min-height:230px}
+figure:first-child{grid-row:span 2}
+figcaption{position:absolute;inset:auto 0 0;padding:52px 20px 16px;background:linear-gradient(0deg,rgba(10,3,4,.92),rgba(10,3,4,0));font-size:16.5px;line-height:1.45}
+.ulaan{background:linear-gradient(180deg,#5d0a07,#2a0506)}
+.hos{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:10px 24px}dt{color:var(--bud)}
+.hos h3{font-size:25px;margin-bottom:16px}
+details{border-bottom:1px solid rgba(239,227,207,.22);padding:14px 0}summary{cursor:pointer;font-size:18px}details p{color:var(--bud);padding-top:8px}
+footer{padding:64px 0 80px;text-align:center}
+@media(max-width:860px){header{align-items:flex-start;min-height:0;padding-bottom:78vw}header .sahna{height:auto;width:158vw;right:-10vw;-webkit-mask-image:linear-gradient(180deg,transparent,#000 38%);mask-image:linear-gradient(180deg,transparent,#000 38%)}.sahna .hun{width:67.71%}header:after{background:linear-gradient(180deg,rgba(14,5,7,.9),rgba(14,5,7,.55) 55%,rgba(14,5,7,0) 75%),linear-gradient(0deg,var(--har),rgba(14,5,7,0) 9%)}.hoch{padding:64px 0 24px}.alham,.zur,.hos{grid-template-columns:1fr}.zur figure:first-child{grid-row:auto}section{padding:56px 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="sahna"><img src="z/hana.webp" alt="" width="1920" height="1080"><img class="hun" src="z/hun.webp" alt="" width="1300" height="610"></div>
+  <button class="hel" type="button"><span class="mn">English</span><span class="en">Монгол</span></button>
+  <div class="dotor"><div class="hoch">
+    <h1><img class="logo" src="z/logo.webp" alt="WHO IS THE KILLER?" width="1100" height="616"></h1>
+    <p class="mn">Өвөлжөөнд цугларсан хүмүүсийн дунд алуурчин бий. Ажлаа хийж, ажиглаж, хурал дээр түүнийг ол. Эсвэл алуурчин нь чи өөрөө.</p>
+    <p class="en">There is a killer among the people of the winter camp. Do your tasks, watch the others and find him at the meeting. Unless it is you.</p>
+    <a class="tovch" data-tat href="#"><span class="mn">Суулгах</span><span class="en">Install</span></a>
+    <div class="doorh"><span class="mn">Windows 10, 11 · 443 MB · Үнэгүй</span><span class="en">Windows 10, 11 · 443 MB · Free</span></div>
+    <div class="utas"><span class="mn">Энэ тоглоом Windows компьютер дээр ажиллана. Энэ хуудсыг компьютероосоо нээгээд суулгаарай.</span><span class="en">This game runs on a Windows computer. Open this page there to install it.</span></div>
+  </div></div>
+</header>
+
+<section id="zaavar"><div class="dotor">
+  <h2><span class="mn">Суулгах заавар</span><span class="en">How to install</span></h2>
+  <ol class="alham">
+    <li><h3><span class="mn">Татаж аваад нээ</span><span class="en">Download and open</span></h3><p class="mn">«Суулгах» дарахад <b>WHO-IS-THE-KILLER-Setup.exe</b> татагдана. Татаж дуусмагц нь нээ.</p><p class="en">Install downloads <b>WHO-IS-THE-KILLER-Setup.exe</b>. Open it when the download is done.</p></li>
+    <li><h3><span class="mn">Windows цэнхэр цонх гаргавал</span><span class="en">If Windows shows a blue window</span></h3><p class="mn"><b>More info</b> дараад <b>Run anyway</b> дар. Шинэ тоглоом бөгөөд төлбөртэй гэрчилгээгүй учраас Windows танихгүй байгаа юм.</p><p class="en">Press <b>More info</b>, then <b>Run anyway</b>. The game is new and has no paid certificate, so Windows does not know it yet.</p></li>
+    <li><h3><span class="mn">Суулгаад тогло</span><span class="en">Install and play</span></h3><p class="mn">«Суулгах» дарж, дуусахад нь «Тоглох» дар. Дараа нь desktop дээрх дүрснээс нээнэ.</p><p class="en">Press Install, and Play when it has finished. After that, open it from the icon on the desktop.</p></li>
+  </ol>
+</div></section>
+
+<section class="ulaan"><div class="dotor">
+  <h2><span class="mn">Өвөлжөөнд юу болдог вэ</span><span class="en">What happens at the camp</span></h2>
+  <div class="zur">
+    <figure><img src="z/hural.webp" alt="" loading="lazy"><figcaption><span class="mn">Их бүрээ үлээхэд бүгд том гэрт цуглана. Mic-ээрээ ярилцаж, сэжигтэй хүнээ онилж санал өгнө.</span><span class="en">When the great horn sounds, everybody gathers in the big ger. You talk on the mic and vote by aiming at whoever you suspect.</span></figcaption></figure>
+    <figure><img src="z/ajil.webp" alt="" loading="lazy"><figcaption><span class="mn">Иргэд мод хагалж, цай самарч, хонио тоолно. Алуурчин ажиллаж байгаа дүр эсгэнэ.</span><span class="en">Citizens chop wood, stir the tea and count the sheep. The killer pretends to.</span></figcaption></figure>
+    <figure><img src="z/ovoljoo.webp" alt="" loading="lazy"><figcaption><span class="mn">Шөнө болж, шуурга шуурна. Бамбар унтарвал эргэн тойрон харанхуй болно.</span><span class="en">Night falls and the storm comes. Once the torches go out, it is dark all around.</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section><div class="dotor hos">
+  <div><h3><span class="mn">Найзуудтайгаа тоглох</span><span class="en">Play with friends</span></h3>
+    <details open><summary><span class="mn">Нэг өрөөнд яаж орох вэ?</span><span class="en">How do we get into one room?</span></summary><p class="mn">Нэг хүн өрөө үүсгээд гарч ирсэн кодоо найзууддаа өгнө. Бусад нь «Кодоор орох» хэсэгт бичээд орно. Нэг өрөөнд 15 хүртэл хүн багтана.</p><p class="en">One of you creates a room and shares its code. The others enter that code to join. A room holds up to 15 people.</p></details>
+    <details><summary><span class="mn">Заавал бүртгүүлэх үү?</span><span class="en">Do I need an account?</span></summary><p class="mn">Үгүй, зочноор тоглож болно. Бүртгүүлбэл мөнгө, level, дүрүүд тань хадгалагдаж, өөр компьютерээс ч гарч ирнэ.</p><p class="en">No, you can play as a guest. With an account your silver, level and characters are kept and follow you to another computer.</p></details>
+    <details><summary><span class="mn">Яаж устгах вэ?</span><span class="en">How do I remove it?</span></summary><p class="mn">Windows-ийн Settings → Apps хэсгээс WHO IS THE KILLER? гэдгийг олж Uninstall дарна.</p><p class="en">In Windows open Settings → Apps, find WHO IS THE KILLER? and press Uninstall.</p></details>
+  </div>
+  <div><h3><span class="mn">Компьютерт тавих шаардлага</span><span class="en">What your computer needs</span></h3>
+    <dl><dt><span class="mn">Систем</span><span class="en">System</span></dt><dd>Windows 10, 11 (64-bit)</dd><dt><span class="mn">Санах ой</span><span class="en">Memory</span></dt><dd>8 GB RAM</dd><dt><span class="mn">График</span><span class="en">Graphics</span></dt><dd>DirectX 11</dd><dt><span class="mn">Дискний зай</span><span class="en">Disk space</span></dt><dd>650 MB</dd><dt><span class="mn">Бусад</span><span class="en">Also</span></dt><dd><span class="mn">Интернэт, микрофон, чихэвч</span><span class="en">Internet, a microphone and headphones</span></dd></dl></div>
+</div></section>
+
+<footer><a class="tovch" data-tat href="#"><span class="mn">Суулгах</span><span class="en">Install</span></a></footer>
+<script>
+// The page finds its own file: on NAME.github.io/REPO the installer is the newest release of that same repository.
+var FAIL='WHO-IS-THE-KILLER-Setup.exe', REPO='';
+(function(){
+  var h=location.hostname, m=h.match(/^([^.]+)\.github\.io$/), r=REPO||(m?m[1]+'/'+(location.pathname.split('/')[1]||h):''), u=r?'https://github.com/'+r+'/releases/latest/download/'+FAIL:FAIL;
+  document.querySelectorAll('[data-tat]').forEach(function(a){a.href=u;a.addEventListener('click',function(){setTimeout(function(){document.getElementById('zaavar').scrollIntoView()},700)})});
+  if(!/Windows/.test(navigator.userAgent))document.querySelector('.utas').style.display='block';
+  var d=document.documentElement, k='mn';try{k=localStorage.getItem('hel')||'mn'}catch(e){} d.lang=k;
+  document.querySelector('.hel').onclick=function(){d.lang=d.lang=='mn'?'en':'mn';try{localStorage.setItem('hel',d.lang)}catch(e){}};
+})();
+</script>
+</body>
+</html>
